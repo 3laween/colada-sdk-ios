@@ -3,6 +3,19 @@
 All notable changes to the Colada iOS SDK (`Colada`) are documented here. Format loosely
 follows [Keep a Changelog](https://keepachangelog.com/); versions follow semver.
 
+## 0.3.1 — 2026-12-17
+
+- **App Store uploads no longer fail with ITMS-90208 when you install with Swift Package
+  Manager** ([#2](https://github.com/3laween/colada-sdk-ios/issues/2)). `Colada.xcframework` is
+  now a dynamic framework, and it stays inside your app.
+
+  **If you added a build step that deletes `Colada.framework` from your app, remove it before
+  upgrading.** With that step left in, your app crashes at launch (`dyld: Library not loaded:
+  @rpath/Colada.framework/Colada`).
+- **The SDK's privacy manifest now reaches your app with CocoaPods too.** It also declares the
+  SDK's `UserDefaults` use (reason `CA92.1`).
+- Debug symbols (dSYMs) ship with the framework, so crashes inside the SDK can be symbolicated.
+
 ## 0.3.0 — 2026-11-24
 
 - **Optional `eventId` on events.** If the same event also reaches the ad platforms from another
