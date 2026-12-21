@@ -19,7 +19,7 @@
 
 ## 0.2.7 — 2026-09-28
 
-- The SDK uses `https://api-ksa.coladaapp.io`. No integration change.
+- Maintenance release.
 
 ## 0.2.1 — 2026-08-24
 
@@ -30,7 +30,7 @@
 - **Breaking:** removed `identifyUser(email:phone:)` and `AttributionEventMetadata.phoneNumber`.
   Use `setExternalUserId(_:)`.
 - **Breaking:** removed `requestTrackingPermission()`, `idfa` and `ColadaTrackingStatus`. If
-  your app's privacy manifest lists `backend.coladaapp.io` as a tracking domain, remove it.
+  your app's privacy manifest lists a Colada domain as a tracking domain, remove it.
 - **Breaking:** `configure(apiKey:)` is now `async throws`.
 - Added `ColadaClipboard` and `ColadaSKAdNetwork`.
 - `reset()` fixes.
