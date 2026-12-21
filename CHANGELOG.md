@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 — 2026-12-21
+
+- Attribution fixes.
+
 ## 0.4.0 — 2026-12-21
 
 - `setExternalUserId(_:name:email:phoneNumber:)` accepts optional contact details.
