@@ -24,8 +24,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Colada",
-            url: "https://github.com/3laween/colada-sdk-ios/releases/download/v0.3.1/Colada.xcframework.zip",
-            checksum: "4146545e6ce064522cb0aca870cb300e8c2d279c14cae36e5153f786570d0f59"
+            url: "https://github.com/3laween/colada-sdk-ios/releases/download/v0.4.0/Colada.xcframework.zip",
+            checksum: "e8889afbbb829747598d66ac3087713edc1e77244e6b49c644e94b7bae90360e"
         ),
     ]
 )
