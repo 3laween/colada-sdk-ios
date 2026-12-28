@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.3 — 2026-12-28
+
+- Maintenance release.
+
 ## 0.4.1 — 2026-12-21
 
 - Attribution fixes.
